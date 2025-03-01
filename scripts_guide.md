@@ -118,4 +118,4 @@ make deploy
 
 ## CI/CD
 
-The project includes a GitHub Actions workflow for CI/CD in the `ci-cd/github-actions-workflow.yml` file. This workflow runs tests, linting checks, and deploys to AWS when code is pushed to the main branch.
+The project includes a GitHub Actions workflow for CI/CD in the `.github/workflows/cicd.yml` file. This workflow runs tests, linting checks, and deploys to AWS when code is pushed to the main branch.
