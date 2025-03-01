@@ -40,13 +40,9 @@ The Intelligent LLM Agent is a robust system designed to process customer feedba
 
 ```
 intelligent-llm-agent-aws/
-├── ci-cd/                      # CI/CD configuration
-│   └── github-actions-workflow.yml
-├── docs/                       # Documentation
-│   ├── api.md
-│   ├── architecture.md
-│   ├── project_summary.md
-│   └── usage.md
+├── .github/workflows                      # CI/CD configuration
+│   └── cicd.yml
+[wiki](https://github.com/jkarthid/intelligent-llm-agent/wiki)  # Documentation
 ├── infrastructure/             # Infrastructure as Code
 │   ├── main.tf
 │   ├── modules/
